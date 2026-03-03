@@ -2,25 +2,16 @@
 
 一个功能完整的绘本制作工具，支持从主题策划、故事创作、角色设定到分镜设计和最终打包输出的完整流程。
 
-## 支持平台
-
-### 🟢 Coze 智能体
-
-本技能专门针对 Coze 平台优化，提供完整的技能包格式。
-
 ## 目录结构
 
 ```
-projects/
-├── picture-book-maker/          # Coze Skill 主目录
+├── picture-book-maker/          # 主目录
 │   ├── SKILL.md                 # 技能入口文件
 │   ├── scripts/                 # 可执行脚本
 │   │   └── pack-book.py        # 绘本打包工具
 │   └── references/              # 参考文档
 │       ├── story-template.md
 │       └── page-guide.md
-├── picture-book-maker.skill     # Coze技能包（打包产物）
-└── README.md                   # 本文件
 ```
 
 ## 核心功能
@@ -86,9 +77,8 @@ python picture-book-maker/scripts/pack-book.py \
 
 ## 版本历史
 
-- v1.0.0 (2025-02-27)
+- v1.0.0
   - 初始版本
-  - 支持 Coze 平台
   - 完整的绘本制作流程
   - 图片下载和重试功能
   - 响应式设计和翻页动画
